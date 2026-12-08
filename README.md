@@ -1,5 +1,7 @@
 # WiseBuy
 
+> **Archived.** Built at HackUPC 2025 (May 2025), no longer maintained.
+
 Developed for HackUPC 2025
 
 DevPost submission: https://devpost.com/software/wisebuy-hdinj7
